@@ -1,5 +1,7 @@
 # md-convert
 
+> **中文简介**：一个零依赖的 Markdown 格式转换工具，一条命令即可把 Markdown 转为 HTML、JSON、CSV、纯文本或目录，还可用作 opencode 技能，让 AI 直接调用。无需安装任何第三方库，只要有 Python 3.8+ 就能运行。
+
 Convert Markdown to HTML, JSON, CSV, plain text, or a table of contents — with a
 single zero-dependency Python script. Works on any machine with Python 3.8+.
 
