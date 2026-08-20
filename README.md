@@ -84,10 +84,10 @@ To use it as an opencode skill, clone this repo into your skills directory:
 
 ```bash
 # global skills
-git clone https://github.com/your-name/md-convert ~/.config/opencode/skills/md-convert
+git clone https://github.com/Ziyech-66/md-convert ~/.config/opencode/skills/md-convert
 
 # or project skills
-git clone https://github.com/your-name/md-convert .opencode/skills/md-convert
+git clone https://github.com/Ziyech-66/md-convert .opencode/skills/md-convert
 ```
 
 The skill loader picks up `SKILL.md` automatically — just restart opencode.
