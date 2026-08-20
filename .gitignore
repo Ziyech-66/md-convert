@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out.html
+out.csv
+out.txt
+out-toc.md
